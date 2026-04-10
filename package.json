@@ -1,0 +1,35 @@
+{
+  "name": "codesnap-tools",
+  "version": "1.0.0",
+  "description": "轻量级本地代码片段管理桌面应用",
+  "main": "./out/main/index.js",
+  "author": "Alex <four_z@163.com>",
+  "license": "MIT",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "lint": "eslint . --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@electron-toolkit/utils": "^4.0.0",
+    "@monaco-editor/react": "^4.6.0",
+    "@types/sql.js": "^1.4.9",
+    "electron": "^28.0.0",
+    "lucide-react": "^0.460.0",
+    "monaco-editor": "^0.45.0",
+    "prettier": "^3.1.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sql.js": "^1.10.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "@vitejs/plugin-react": "^4.2.1",
+    "electron-vite": "^2.0.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.10"
+  }
+}
